@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya.jpg" alt="FUJIMIYA — Sonhe. Crie. Evolua." width="100%" />
+  <img src="https://raw.githubusercontent.com/Fuyimiya/Fuyimiya/main/assets/banner-fujimiya-centralizado.jpg" alt="FUJIMIYA" width="100%" />
 </p>
 
 <h1 align="center">🖤💜 FUJIMIYA 💜🖤</h1>
 
 <p align="center">
-  <strong>Sonhe. Crie. Evolua.</strong><br />
-  <em>夢みて、創って、進化する。</em>
+   <br />
+   
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/FUJIMIYA-111111?style=for-the-badge" alt="FUJIMIYA" />
-  <img src="https://img.shields.io/badge/Sonhe._Crie._Evolua.-FF2E9A?style=for-the-badge" alt="Sonhe. Crie. Evolua." />
+   
 </p>
 
 <p align="center"><strong>🖥️ site_empresa — loja de hardware</strong></p>
@@ -51,4 +51,4 @@ Entrar pelo link: https://github.com/Fuyimiya/site_empresa.git
 
 ---
 
-<p align="center"><em>🖤💜 <strong>FUJIMIYA</strong> — Sonhe. Crie. Evolua. 💜🖤</em></p>
+<p align="center"><em>🖤💜 <strong>FUJIMIYA</strong> 💜🖤</em></p>
